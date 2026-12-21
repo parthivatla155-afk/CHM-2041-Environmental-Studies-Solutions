@@ -1,7 +1,7 @@
 {
-    "name":  "react-example",
+    "name":  "chm-2041-environmental-studies-solutions",
     "private":  true,
-    "version":  "0.0.0",
+    "version":  "1.0.1",
     "type":  "module",
     "scripts":  {
                     "dev":  "vite --port=3000 --host=0.0.0.0",
@@ -39,7 +39,7 @@
     "main":  "electron.cjs",
     "build":  {
                   "appId":  "com.student.desktopapp",
-                  "productName":  "react-example",
+                  "productName":  "CHM-2041-Solutions",
                   "directories":  {
                                       "output":  "release"
                                   },

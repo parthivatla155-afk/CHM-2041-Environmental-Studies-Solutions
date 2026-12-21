@@ -25,7 +25,7 @@ jobs:
         run: npm install --legacy-peer-deps
 
       - name: Build Electron Windows installer
-        run: npm run electron:build
+        run: npm run electron:build -- --publish never
 
       - name: Upload Windows Installer to GitHub Release
         uses: softprops/action-gh-release@v2
@@ -33,3 +33,4 @@ jobs:
           files: release/*.exe
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+

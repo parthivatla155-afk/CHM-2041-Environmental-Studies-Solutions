@@ -1,0 +1,6 @@
+{
+  "name": "CHM 2041 Environmental Studies Solutions",
+  "description": "Complete textbook-grade solutions, schematic diagrams, chemical equations, and interactive numerical calculators for ITER SOA University CHM 2041 Assignments 1, 2, and 3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

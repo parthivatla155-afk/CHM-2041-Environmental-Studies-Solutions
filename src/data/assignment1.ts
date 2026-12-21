@@ -1,0 +1,651 @@
+import type { Assignment } from '../types/solutions';
+
+export const assignment1: Assignment = {
+  id: 1,
+  title: 'Assignment 1',
+  shortTitle: 'Assignment 1',
+  topic: 'Introduction to Environmental Studies, Ecosystem and Biodiversity',
+  academicYear: '2026–27',
+  sourcePdf: '/assets/aistudio/ASSIGMENT_1__IES_CHM_2024_3RD_Sem_2026-27_b2de4a39.pdf',
+  questions: [
+    {
+      id: 'a1-q1',
+      assignmentId: 1,
+      number: 1,
+      question: 'Justify environmental studies is multidisciplinary in nature.',
+      cos: ['CO1'],
+      learningLevels: ['L1'],
+      summary:
+        'Environmental studies integrates natural sciences, engineering, social sciences, law, and economics because environmental challenges have interconnected physical, biological, and human dimensions.',
+      blocks: [
+        {
+          type: 'paragraph',
+          text: 'Environmental Studies deals with the physical, chemical, biological, social, and cultural interactions between humans and the environment. Because no single academic discipline can independently explain or solve complex issues such as climate change, water pollution, biodiversity loss, or resource depletion, environmental studies is inherently multidisciplinary.',
+        },
+        {
+          type: 'heading',
+          text: 'Contributions of Major Disciplines',
+        },
+        {
+          type: 'table',
+          caption: 'Table 1.1 — Role of allied disciplines in environmental studies',
+          headers: ['Discipline', 'Core Contribution to Environmental Studies'],
+          rows: [
+            ['Biology, Botany & Zoology', 'Explains ecosystems, food webs, biodiversity, habitat requirements, and bio-indicators of pollution.'],
+            ['Chemistry & Biochemistry', 'Studies chemical pollutants, reaction pathways (acid rain, ozone depletion), biogeochemical cycles, and water/air chemistry.'],
+            ['Physics & Earth Sciences', 'Explains energy flow, thermodynamics, meteorology, atmospheric circulation, hydrology, soil formation, and remote sensing.'],
+            ['Engineering & Technology', 'Designs wastewater treatment plants, electrostatic precipitators, renewable energy systems, clean technologies, and waste management infrastructure.'],
+            ['Mathematics & Computer Science', 'Enables pollutant dispersion modelling, population forecasting, GIS mapping, statistical data analysis, and climate simulations.'],
+            ['Economics & Management', 'Quantifies cost-benefit ratios, resource valuation, carbon trading, green accounting, and sustainable supply chains.'],
+            ['Sociology, Geography & Ethics', 'Addresses population growth, environmental justice, public awareness, traditional ecological knowledge, and conservation ethics.'],
+            ['Law & Political Science', 'Formulates and enforces environmental acts (e.g., EPA 1986), international treaties (Paris Agreement, Montreal Protocol), and EIA governance.'],
+            ['Medicine & Public Health', 'Evaluates epidemiology, toxicity, dose-response relationships, and health impacts of contaminated air, water, and food.'],
+          ],
+        },
+        {
+          type: 'callout',
+          title: 'Illustrative Example: Controlling Urban Air Pollution',
+          body: 'Solving smog in a metropolitan city requires chemistry to identify NOx and VOCs, atmospheric physics to model inversion layers, mechanical engineering to improve combustion and catalytic converters, economics to price congestion, sociology to promote public transit, and law to enforce emission standards such as Bharat Stage VI.',
+        },
+        {
+          type: 'paragraph',
+          text: 'Therefore, environmental studies acts as an umbrella discipline that synthesizes theoretical principles from pure sciences, practical tools from engineering, and regulatory frameworks from the humanities to achieve sustainable development.',
+        },
+      ],
+      keyTakeaways: [
+        'Environmental problems span ecological, chemical, physical, economic, social, and legal domains.',
+        'Pure sciences explain the cause; engineering builds the remedy; law and economics govern implementation.',
+      ],
+    },
+    {
+      id: 'a1-q2',
+      assignmentId: 1,
+      number: 2,
+      question: 'Discuss vertical structure of atmosphere and significance of each layer with suitable diagram.',
+      cos: ['CO1'],
+      learningLevels: ['L1'],
+      hasDiagram: true,
+      summary:
+        'Based on vertical temperature gradients, the atmosphere is divided into five concentric layers: troposphere, stratosphere, mesosphere, thermosphere (ionosphere), and exosphere.',
+      blocks: [
+        {
+          type: 'paragraph',
+          text: 'The atmosphere is the gaseous envelope surrounding the Earth, extending up to roughly 10,000 km above sea level. Nearly 99% of its total mass lies within the lowest 32 km. On the basis of how temperature varies with altitude (lapse rate), the atmosphere is divided into five distinct layers separated by thin transition boundaries known as pauses.',
+        },
+        {
+          type: 'diagram',
+          id: 'atmosphere-layers',
+          figureLabel: 'Fig. 1.1',
+          caption: 'Vertical temperature profile and layered structure of the Earth’s atmosphere showing approximate altitudes, pauses, and key phenomena.',
+        },
+        {
+          type: 'heading',
+          text: 'Layers and Their Environmental Significance',
+        },
+        {
+          type: 'table',
+          caption: 'Table 1.2 — Summary of atmospheric layers and significance',
+          headers: ['Layer', 'Altitude Range', 'Temperature Trend', 'Key Significance'],
+          rows: [
+            [
+              'Troposphere',
+              '0 – 8 km (poles) to 18 km (equator); avg. ~12 km',
+              'Decreases with altitude (~6.5 °C/km, normal lapse rate) from +15 °C to −56 °C',
+              'Contains ~75–80% of atmospheric mass and nearly all water vapour. Site of all weather phenomena (clouds, rain, storms, winds), biological respiration, and conventional commercial aviation.',
+            ],
+            [
+              'Stratosphere',
+              '~12 – 50 km',
+              'Increases with altitude (−56 °C to ~0 °C) due to UV absorption by ozone',
+              'Houses the ozone layer (15–35 km) which absorbs harmful solar UV-B and UV-C radiation, protecting terrestrial life. Calm, dry, turbulence-free air makes it ideal for supersonic and long-haul jet cruising.',
+            ],
+            [
+              'Mesosphere',
+              '50 – 85 km',
+              'Decreases sharply with altitude (~0 °C down to −90 °C)',
+              'Coldest layer of the atmosphere. Burns up most incoming meteoroids through atmospheric friction, protecting the Earth’s surface. Hosts rare noctilucent clouds.',
+            ],
+            [
+              'Thermosphere (Ionosphere)',
+              '85 – 500/600 km',
+              'Increases rapidly (+500 °C to >1,500 °C) from absorption of solar X-rays and EUV',
+              'Gas molecules are ionized by solar radiation, forming the ionosphere (D, E, F layers) which reflects high-frequency radio waves for long-distance communication. Site of auroras (Aurora Borealis/Australis) and Low Earth Orbit satellites including the ISS.',
+            ],
+            [
+              'Exosphere',
+              '500/600 – ~10,000 km',
+              'Very high kinetic temperature, extremely low density',
+              'Gradual transition into outer space dominated by light gases (hydrogen and helium). Satellites orbit with negligible atmospheric drag.',
+            ],
+          ],
+        },
+        {
+          type: 'paragraph',
+          text: 'The transition zones—tropopause, stratopause, and mesopause—act as thermal lids that restrict rapid vertical mixing of air and pollutants between adjacent layers.',
+        },
+      ],
+      keyTakeaways: [
+        'Troposphere: weather, life support, lapse rate −6.5 °C/km.',
+        'Stratosphere: ozone shield (UV absorption), temperature inversion.',
+        'Mesosphere: coldest layer, burns meteors.',
+        'Thermosphere/Ionosphere: radio wave reflection, auroras, ISS orbit.',
+      ],
+    },
+    {
+      id: 'a1-q3',
+      assignmentId: 1,
+      number: 3,
+      question: 'Define food chain. Write the types of food chain with example.',
+      cos: ['CO1'],
+      learningLevels: ['L1'],
+      summary:
+        'A food chain is the linear sequence of organisms transferring food energy through successive trophic levels; the two primary types are Grazing Food Chain (GFC) and Detritus Food Chain (DFC).',
+      blocks: [
+        {
+          type: 'heading',
+          text: 'Definition',
+        },
+        {
+          type: 'paragraph',
+          text: 'A food chain is the linear sequence of organisms in an ecosystem through which nutrients and chemical energy are transferred in the form of food, from producers (autotrophs) to successive levels of consumers (heterotrophs), by the repeated process of eating and being eaten. Each step in a food chain is called a trophic level.',
+        },
+        {
+          type: 'heading',
+          text: 'Types of Food Chains',
+        },
+        {
+          type: 'list',
+          ordered: true,
+          items: [
+            {
+              label: 'Grazing Food Chain (GFC)',
+              text: 'Starts directly from living green plants or photosynthetic algae (primary producers), proceeds to grazing herbivores (primary consumers), and then to carnivores (secondary and tertiary consumers). It depends directly on solar radiation and is the dominant pathway for energy flow in aquatic ecosystems.',
+            },
+            {
+              label: 'Detritus Food Chain (DFC)',
+              text: 'Begins with dead organic matter (detritus—fallen leaves, dead bodies, animal excreta). Detritivores and decomposers (bacteria, fungi, earthworms, springtails) break down the organic material and are in turn consumed by small predators. DFC accounts for a larger fraction of energy flow in mature terrestrial forest ecosystems.',
+            },
+            {
+              label: 'Parasitic Food Chain (Auxiliary Type)',
+              text: 'Energy flows from larger host organisms to progressively smaller parasites living on or inside them (e.g., Tree → Fruit-eating birds → Lice/Bugs → Hyper-parasitic protozoa/bacteria). Unlike GFC, the body size of organisms decreases at higher trophic levels.',
+            },
+          ],
+        },
+        {
+          type: 'table',
+          caption: 'Table 1.3 — Representative examples of each food chain type',
+          headers: ['Type', 'Ecosystem', 'Example Sequence'],
+          rows: [
+            ['Grazing (GFC)', 'Grassland', 'Grass → Grasshopper → Frog → Snake → Hawk'],
+            ['Grazing (GFC)', 'Pond / Aquatic', 'Phytoplankton → Zooplankton → Small fish → Large fish → Heron'],
+            ['Grazing (GFC)', 'Forest', 'Leaves/Shrubs → Deer → Tiger'],
+            ['Detritus (DFC)', 'Mangrove / Forest Floor', 'Dead fallen leaves → Earthworm / Bacteria & Fungi → Small bird / Beetle → Frog / Snake'],
+            ['Parasitic', 'Terrestrial', 'Tree → Bird → Ectoparasite (tick/louse) → Bacteria'],
+          ],
+        },
+        {
+          type: 'paragraph',
+          text: 'In natural ecosystems, grazing and detritus food chains rarely operate in isolation; they interconnect at multiple trophic levels to form a complex food web that enhances ecological stability.',
+        },
+      ],
+      keyTakeaways: [
+        'GFC starts with living green plants; dominant in aquatic systems.',
+        'DFC starts with dead organic matter; dominant in forest/terrestrial systems.',
+        'Energy transfers unidirectionally along trophic levels.',
+      ],
+    },
+    {
+      id: 'a1-q4',
+      assignmentId: 1,
+      number: 4,
+      question: 'Define biogeocycle and discuss nitrogen cycle with suitable schematic diagram.',
+      cos: ['CO1'],
+      learningLevels: ['L2'],
+      hasDiagram: true,
+      summary:
+        'A biogeochemical cycle describes the cyclic movement of essential chemical elements between biotic and abiotic spheres. The nitrogen cycle moves N₂ through fixation, nitrification, assimilation, ammonification, and denitrification.',
+      blocks: [
+        {
+          type: 'heading',
+          text: 'Definition of Biogeochemical Cycle (Biogeocycle)',
+        },
+        {
+          type: 'paragraph',
+          text: 'A biogeochemical cycle (biogeocycle) is the continuous, cyclic pathway through which essential chemical elements (such as carbon, nitrogen, phosphorus, sulfur, and water) circulate between the living (biotic: plants, animals, microbes) and non-living (abiotic: atmosphere, lithosphere, hydrosphere) components of the biosphere. They are classified as gaseous cycles (e.g., C, N, O) and sedimentary cycles (e.g., P, S).',
+        },
+        {
+          type: 'heading',
+          text: 'The Nitrogen Cycle',
+        },
+        {
+          type: 'paragraph',
+          text: 'Nitrogen constitutes about 78% of the Earth’s atmosphere by volume and is a vital building block of amino acids, proteins, enzymes, chlorophyll, and nucleic acids (DNA/RNA). However, atmospheric dinitrogen (N₂) contains a very strong triple covalent bond (N≡N) and cannot be absorbed directly by most plants or animals. It must first be converted into biologically usable forms (NH₄⁺, NO₃⁻) through five key stages.',
+        },
+        {
+          type: 'diagram',
+          id: 'nitrogen-cycle',
+          figureLabel: 'Fig. 1.2',
+          caption: 'Schematic representation of the terrestrial and atmospheric nitrogen cycle illustrating all five transformation steps.',
+        },
+        {
+          type: 'list',
+          ordered: true,
+          items: [
+            {
+              label: 'Nitrogen Fixation',
+              text: 'Conversion of inert atmospheric N₂ into ammonia (NH₃) or ammonium ions (NH₄⁺). Occurs via (a) Biological fixation by symbiotic bacteria (Rhizobium in legume root nodules), free-living bacteria (Azotobacter, Clostridium), and cyanobacteria (Anabaena, Nostoc); (b) Atmospheric fixation by lightning converting N₂ + O₂ → NO/NO₂; and (c) Industrial fixation by the Haber–Bosch process (N₂ + 3H₂ → 2NH₃) for fertilizers.',
+            },
+            {
+              label: 'Nitrification',
+              text: 'Two-step aerobic oxidation of ammonium into nitrate in soil by chemoautotrophic bacteria. First, Nitrosomonas oxidizes NH₄⁺ to nitrite (NO₂⁻); second, Nitrobacter oxidizes NO₂⁻ to nitrate (NO₃⁻), the preferred form absorbed by plants.',
+            },
+            {
+              label: 'Assimilation',
+              text: 'Plant roots absorb NO₃⁻ and NH₄⁺ ions and incorporate nitrogen into organic molecules (amino acids, proteins, nucleic acids). Animals obtain organic nitrogen by feeding on plants or other animals.',
+            },
+            {
+              label: 'Ammonification (Mineralization)',
+              text: 'When plants and animals die or excrete waste (urea, uric acid), decomposer bacteria (Bacillus, Proteus) and fungi convert complex organic nitrogen compounds back into ammonia (NH₃) and ammonium (NH₄⁺).',
+            },
+            {
+              label: 'Denitrification',
+              text: 'Under anaerobic conditions (waterlogged soils, deep sediments), denitrifying bacteria such as Pseudomonas and Thiobacillus reduce NO₃⁻ back to gaseous N₂ (and minor N₂O), returning nitrogen to the atmosphere and closing the cycle.',
+            },
+          ],
+        },
+        {
+          type: 'equations',
+          title: 'Key Chemical Transformations',
+          items: [
+            { label: 'Fixation', equation: 'N₂ + 8H⁺ + 8e⁻ + 16ATP  →  2NH₃ + H₂ + 16ADP + 16Pᵢ', note: 'Catalyzed by nitrogenase' },
+            { label: 'Nitrification (Step 1)', equation: '2NH₄⁺ + 3O₂  →  2NO₂⁻ + 4H⁺ + 2H₂O', note: 'Nitrosomonas' },
+            { label: 'Nitrification (Step 2)', equation: '2NO₂⁻ + O₂  →  2NO₃⁻', note: 'Nitrobacter' },
+            { label: 'Denitrification', equation: '2NO₃⁻ + 10e⁻ + 12H⁺  →  N₂↑ + 6H₂O', note: 'Pseudomonas (anaerobic)' },
+          ],
+        },
+      ],
+      keyTakeaways: [
+        'Atmospheric N₂ (78%) is unusable due to its strong N≡N triple bond.',
+        'Five stages: Fixation → Nitrification → Assimilation → Ammonification → Denitrification.',
+        'Key microbes: Rhizobium/Azotobacter (fixation), Nitrosomonas & Nitrobacter (nitrification), Pseudomonas (denitrification).',
+      ],
+    },
+    {
+      id: 'a1-q5',
+      assignmentId: 1,
+      number: 5,
+      question:
+        'Discuss energy flow in an ecosystem with a schematic diagram. Justify energy flow in an ecosystem follows the 1st and 2nd laws of thermodynamics.',
+      cos: ['CO1'],
+      learningLevels: ['L2'],
+      hasDiagram: true,
+      summary:
+        'Energy moves unidirectionally from the sun through trophic levels, losing roughly 90% as metabolic heat at each transfer (Lindeman’s 10% Law), strictly obeying both laws of thermodynamics.',
+      blocks: [
+        {
+          type: 'paragraph',
+          text: 'Energy flow is the movement of energy through an ecosystem’s trophic hierarchy. Unlike nutrients, which recycle repeatedly, energy flows strictly unidirectionally and cannot be reused once dissipated as heat. Solar radiation is the ultimate source of energy for almost all ecosystems (excluding deep-sea hydrothermal vents).',
+        },
+        {
+          type: 'diagram',
+          id: 'energy-flow',
+          figureLabel: 'Fig. 1.3',
+          caption: 'Unidirectional box-and-pipe model of energy flow illustrating Lindeman’s 10% Law and progressive metabolic heat loss.',
+        },
+        {
+          type: 'heading',
+          text: 'Lindeman’s 10% Law',
+        },
+        {
+          type: 'paragraph',
+          text: 'Formulated by Raymond Lindeman (1942), the 10% Law states that during the transfer of energy from one trophic level to the next, only about 10% of the stored chemical energy is converted into biomass at the higher trophic level. The remaining ~90% is lost to the environment as heat through respiration, movement, maintenance, and undigested waste (detritus). Consequently, food chains rarely exceed 4 to 5 trophic levels.',
+        },
+        {
+          type: 'heading',
+          text: 'Justification Using the 1st and 2nd Laws of Thermodynamics',
+        },
+        {
+          type: 'list',
+          ordered: true,
+          items: [
+            {
+              label: 'First Law of Thermodynamics (Conservation of Energy)',
+              text: 'Energy can neither be created nor destroyed; it can only be transformed from one form to another. In an ecosystem, green plants (producers) do not create energy—they capture solar electromagnetic energy and convert it into chemical bond energy (glucose) via photosynthesis (Gross Primary Productivity). Herbivores and carnivores transform that chemical energy into kinetic energy (movement), bio-electrical signals, new biomass, and thermal energy. At every trophic boundary, Total Energy Entering = Biomass Stored + Waste/Detritus + Heat Released.',
+            },
+            {
+              label: 'Second Law of Thermodynamics (Law of Entropy)',
+              text: 'No energy transformation is 100% efficient; during every transfer or conversion, a portion of useful high-quality energy degrades into low-quality, dispersed heat energy, increasing the entropy (disorder) of the universe. In an ecosystem, at every trophic step (plants → herbivores → carnivores), cellular respiration dissipates ~90% of chemical energy as non-reusable infrared heat into the atmosphere. Because heat cannot be recaptured by plants to synthesize food, energy flow is strictly unidirectional and ecosystems require a continuous external supply of sunlight.',
+            },
+          ],
+        },
+        {
+          type: 'callout',
+          title: 'Energy Budget Check',
+          body: 'If producers fix 10,000 kcal of chemical energy, primary consumers receive ~1,000 kcal, secondary consumers ~100 kcal, and tertiary consumers only ~10 kcal. This explains why the pyramid of energy is always upright.',
+        },
+      ],
+      keyTakeaways: [
+        '1st Law: Solar energy transforms into chemical, kinetic, and heat energy without loss in total quantity.',
+        '2nd Law: ~90% degrades to heat at each trophic transfer, increasing entropy and preventing cycling of energy.',
+        'Because of the 10% Law, pyramids of energy are always upright and food chains stay short (3–5 links).',
+      ],
+    },
+    {
+      id: 'a1-q6',
+      assignmentId: 1,
+      number: 6,
+      question: 'What is ecological succession, Discuss the principle of ecological succession with a suitable diagram?',
+      cos: ['CO1'],
+      learningLevels: ['L2'],
+      hasDiagram: true,
+      summary:
+        'Ecological succession is the orderly, directional replacement of biological communities in a habitat over time until a stable climax community is established.',
+      blocks: [
+        {
+          type: 'heading',
+          text: 'Definition',
+        },
+        {
+          type: 'paragraph',
+          text: 'Ecological succession is the gradual, orderly, and predictable process by which the species composition and structure of an ecological community change over time in a given area, ultimately culminating in a relatively stable, self-perpetuating climax community that is in equilibrium with the local climate and environment.',
+        },
+        {
+          type: 'list',
+          items: [
+            { label: 'Primary Succession', text: 'Occurs on a previously lifeless, bare substrate lacking soil (e.g., cooled volcanic lava, freshly exposed rock, retreating glacier). Very slow (hundreds to thousands of years).' },
+            { label: 'Secondary Succession', text: 'Occurs in an area where a previous community was disturbed or destroyed but soil and some seeds remain (e.g., after forest fire, flood, or abandoned farmland). Much faster (decades).' },
+          ],
+        },
+        {
+          type: 'diagram',
+          id: 'ecological-succession',
+          figureLabel: 'Fig. 1.4',
+          caption: 'Sequential stages of ecological succession (xerarch/terrestrial) from bare substrate through pioneer and seral communities to the climax forest.',
+        },
+        {
+          type: 'heading',
+          text: 'Principle & Mechanism of Ecological Succession (Clements’ Model)',
+        },
+        {
+          type: 'paragraph',
+          text: 'According to F. E. Clements, the fundamental principle of succession is that each community modifies its own physical environment (soil depth, moisture, light, humus), making conditions less suitable for itself and more suitable for the next, more complex seral stage. It proceeds through five core phases:',
+        },
+        {
+          type: 'list',
+          ordered: true,
+          items: [
+            {
+              label: 'Nudation',
+              text: 'Formation of a completely bare, lifeless area due to topographic causes (landslides, erosion), climatic causes (glaciers, severe drought, fire), or biotic factors (overgrazing, deforestation).',
+            },
+            {
+              label: 'Invasion (Migration, Ecesis & Aggregation)',
+              text: 'Propagules (spores, seeds, rhizomes) of pioneer species reach the bare site by wind, water, or animals (Migration). They germinate and successfully establish under harsh conditions (Ecesis), then multiply to form dense colonies (Aggregation).',
+            },
+            {
+              label: 'Competition and Coaction',
+              text: 'As population density grows, individuals compete (both intraspecifically and interspecifically) for limited nutrients, light, water, and space. Coaction refers to mutual effects species exert on one another, leading to elimination of weaker competitors.',
+            },
+            {
+              label: 'Reaction',
+              text: 'The most crucial driving principle of succession: established organisms actively alter the abiotic habitat (lichens secrete weak acids to weather rock; dead organic matter builds humus and retains moisture). These modified conditions favor larger, more demanding incoming species.',
+            },
+            {
+              label: 'Stabilization (Climax Community)',
+              text: 'After a sequence of transitional communities (seres), a diverse, mature, and stable community—the climax community (e.g., deciduous or evergreen forest)—emerges in dynamic balance with the regional climate. Productivity/respiration ratio (P/R) approaches 1.',
+            },
+          ],
+        },
+      ],
+      keyTakeaways: [
+        'Each seral community alters the habitat (Reaction), enabling the next community to outcompete it.',
+        'Succession stages: Nudation → Invasion → Competition & Coaction → Reaction → Stabilization (Climax).',
+        'Key trends: biomass increases, species diversity increases, soil humus deepens, and stability rises.',
+      ],
+    },
+    {
+      id: 'a1-q7',
+      assignmentId: 1,
+      number: 7,
+      question: 'What is biodiversity, Discuss various types of biodiversity',
+      cos: ['CO1'],
+      learningLevels: ['L1'],
+      summary:
+        'Biodiversity is the total variety and variability of all living organisms across genes, species, and ecosystems.',
+      blocks: [
+        {
+          type: 'heading',
+          text: 'Definition',
+        },
+        {
+          type: 'paragraph',
+          text: 'Biodiversity (biological diversity) refers to the variety and variability among all living organisms from all sources—terrestrial, marine, and other aquatic ecosystems—and the ecological complexes of which they are part. It encompasses diversity within species, between species, and of ecosystems (Convention on Biological Diversity, 1992).',
+        },
+        {
+          type: 'heading',
+          text: 'Three Fundamental Types of Biodiversity',
+        },
+        {
+          type: 'table',
+          caption: 'Table 1.4 — Levels of biological diversity with Indian examples',
+          headers: ['Type', 'Definition & Scope', 'Significance', 'Examples'],
+          rows: [
+            [
+              'Genetic Diversity',
+              'Variation in genetic makeup (genes, alleles, chromosomes) within individuals of a single species.',
+              'Provides raw material for evolution, disease resistance, and adaptation to environmental stress (drought, salinity, climate shifts).',
+              'Over 50,000 genetically distinct strains of rice (Oryza sativa) and 1,000+ varieties of mango in India; potency variation of reserpine in Rauwolfia serpentina across Himalayan altitudes.',
+            ],
+            [
+              'Species Diversity',
+              'Variety and relative abundance of different species within a given geographical region or habitat. Measured by species richness and evenness.',
+              'Enhances ecosystem productivity, pollination, resilience, and functional redundancy against disturbances.',
+              'Western Ghats harbour far greater amphibian species richness than the Eastern Ghats; coral reefs and tropical rainforests hold exceptional species counts.',
+            ],
+            [
+              'Ecosystem (Ecological) Diversity',
+              'Variety of distinct habitats, biotic communities, ecological processes, and physical environments across a landscape or country.',
+              'Sustains major biogeochemical cycles, hydrological regulation, climate buffering, and specialized evolutionary niches.',
+              'India exhibits diverse biomes: tropical rainforests, Thar desert, mangroves (Sundarbans), alpine meadows, coral reefs (Gulf of Mannar), and freshwater wetlands (Chilika Lake).',
+            ],
+          ],
+        },
+        {
+          type: 'paragraph',
+          text: 'Ecologists further distinguish ecosystem diversity spatially into Alpha diversity (richness within a single habitat), Beta diversity (turnover of species between adjacent habitats), and Gamma diversity (total richness across a broad landscape).',
+        },
+      ],
+      keyTakeaways: [
+        'Genetic diversity ensures adaptability within a species.',
+        'Species diversity measures richness and evenness across species.',
+        'Ecosystem diversity reflects the variety of habitats and ecological processes.',
+      ],
+    },
+    {
+      id: 'a1-q8',
+      assignmentId: 1,
+      number: 8,
+      question: 'What do you understand by hot spot biodiversity? Briefly discuss the hot spot biodiversity of India.',
+      cos: ['CO1'],
+      learningLevels: ['L1'],
+      summary:
+        'A biodiversity hotspot (Myers concept) is a biogeographic region with ≥1,500 endemic vascular plant species that has lost ≥70% of its original habitat. India shares 4 of the world’s 36 hotspots.',
+      blocks: [
+        {
+          type: 'heading',
+          text: 'Meaning & Criteria of Biodiversity Hotspots',
+        },
+        {
+          type: 'paragraph',
+          text: 'The term “biodiversity hotspot” was coined by British ecologist Norman Myers in 1988 to prioritize global conservation efforts toward regions with unusually high concentrations of irreplaceable species facing severe threat. According to Conservation International, a region qualifies as a hotspot if it meets two strict criteria:',
+        },
+        {
+          type: 'list',
+          ordered: true,
+          items: [
+            { label: 'High Endemism', text: 'Must contain at least 1,500 species of vascular plants (~0.5% of the world’s total) as endemics—species found nowhere else on Earth.' },
+            { label: 'High Degree of Threat', text: 'Must have lost at least 70% of its original primary native vegetation (habitat).' },
+          ],
+        },
+        {
+          type: 'paragraph',
+          text: 'Worldwide, 36 biodiversity hotspots have been recognized. Although they cover only ~2.5% of Earth’s land surface, they support more than half of the world’s endemic plant species and nearly 43% of endemic bird, mammal, reptile, and amphibian species.',
+        },
+        {
+          type: 'heading',
+          text: 'The Four Biodiversity Hotspots of India',
+        },
+        {
+          type: 'table',
+          caption: 'Table 1.5 — Biodiversity hotspots extending into India',
+          headers: ['Hotspot Region', 'Geographical Extent in India', 'Notable Endemic & Threatened Flora / Fauna'],
+          rows: [
+            [
+              '1. The Himalayas (Eastern Himalayas)',
+              'Entire Indian Himalayan region (Jammu & Kashmir, Ladakh, Himachal, Uttarakhand, Sikkim, Arunachal Pradesh, Darjeeling hills).',
+              'Red panda, snow leopard, golden langur, Himalayan tahr, clouded leopard, musk deer; rich rhododendrons, orchids, and medicinal herbs.',
+            ],
+            [
+              '2. Western Ghats (and Sri Lanka)',
+              '1,600 km mountain chain along India’s west coast spanning Gujarat, Maharashtra, Goa, Karnataka, Kerala, and Tamil Nadu.',
+              'Lion-tailed macaque, Nilgiri tahr, Malabar civet, Nilgiri langur, purple frog; high amphibian & evergreen plant endemism (Neelakurinji, Dipterocarps).',
+            ],
+            [
+              '3. Indo-Burma',
+              'North-eastern India south of the Brahmaputra (Meghalaya, Manipur, Mizoram, Nagaland, Tripura, southern Assam) and parts of Andaman Islands.',
+              'Brow-antlered deer (Sangai of Loktak Lake), hoolock gibbon, white-winged wood duck, diverse freshwater turtles, pitcher plant (Nepenthes khasiana).',
+            ],
+            [
+              '4. Sundaland',
+              'Nicobar Islands group in the Bay of Bengal (extending into Indonesia, Malaysia, Singapore, Brunei, Philippines).',
+              'Nicobar megapode, Nicobar tree shrew, saltwater crocodile, giant leatherback turtle, rich mangrove forests and coral reef ecosystems.',
+            ],
+          ],
+        },
+      ],
+      keyTakeaways: [
+        'Qualification thresholds: ≥1,500 endemic vascular plant species AND ≥70% habitat loss.',
+        'India hosts 4 of 36 global hotspots: Himalaya, Western Ghats, Indo-Burma, and Sundaland (Nicobar).',
+      ],
+    },
+    {
+      id: 'a1-q9',
+      assignmentId: 1,
+      number: 9,
+      question: 'Discuss various threats to biodiversity in India.',
+      cos: ['CO1'],
+      learningLevels: ['L1'],
+      summary:
+        'Biodiversity in India faces pressure from habitat loss and fragmentation, poaching, human-wildlife conflict, invasive alien species, pollution, over-exploitation, and climate change.',
+      blocks: [
+        {
+          type: 'paragraph',
+          text: 'India is one of the 17 megadiverse nations, holding nearly 7–8% of the world’s recorded species on just 2.4% of global land area. However, rapid population growth, urbanization, and industrial expansion place severe pressure on native flora and fauna. Major threats are summarized under the HIPPO/HIPPCO framework:',
+        },
+        {
+          type: 'list',
+          ordered: true,
+          items: [
+            {
+              label: 'Habitat Loss and Fragmentation',
+              text: 'The single largest driver of extinction. Deforestation for agriculture, mining, highways, dams, and urban sprawl shrinks ecosystems and breaks continuous forests into isolated patches. Isolated populations suffer inbreeding depression and blocked migratory corridors (affecting tigers, elephants, and birds).',
+            },
+            {
+              label: 'Poaching and Illegal Wildlife Trade',
+              text: 'Targeted hunting for commercial products—ivory (elephants), horn (Indian one-horned rhinoceros), skin and bones (tigers and leopards), musk pods (musk deer), and star tortoises—drives severe population crashes despite legal bans.',
+            },
+            {
+              label: 'Human–Wildlife Conflict',
+              text: 'Shrinking forest buffers force elephants, leopards, wild boars, and tigers into agricultural fields and settlements, causing crop raiding, livestock loss, and human casualties, which often leads to retaliatory killings and poisoning.',
+            },
+            {
+              label: 'Invasive Alien Species',
+              text: 'Non-native organisms introduced accidentally or intentionally outcompete indigenous species lacking natural predators. Examples in India include Lantana camara, Parthenium hysterophorus (congress grass), Prosopis juliflora, and Eichhornia crassipes (water hyacinth choking lakes and wetlands).',
+            },
+            {
+              label: 'Environmental Pollution',
+              text: 'Industrial effluents, pesticide runoff (causing DDT biomagnification and eggshell thinning in raptors), veterinary drug diclofenac (wiping out >97% of Indian vultures), plastic ingestion in marine fauna, oil spills, and acid rain degrade habitats and cause direct mortality.',
+            },
+            {
+              label: 'Over-Exploitation of Resources',
+              text: 'Unsustainable harvesting of timber, medicinal plants (taxol, sandalwood), groundwater, and commercial overfishing deplete stocks faster than natural regeneration rates.',
+            },
+            {
+              label: 'Climate Change and Extreme Events',
+              text: 'Rising temperatures, erratic monsoons, coral bleaching (Gulf of Mannar, Lakshadweep), sea-level rise threatening Sundarbans mangroves, and upward shift of alpine species zones destabilize delicate ecosystems.',
+            },
+          ],
+        },
+      ],
+      keyTakeaways: [
+        'Habitat loss & fragmentation is the #1 threat to Indian biodiversity.',
+        'Classic Indian case studies: diclofenac vulture crash, water hyacinth/Lantana invasion, and rhino/tiger poaching.',
+      ],
+    },
+    {
+      id: 'a1-q10',
+      assignmentId: 1,
+      number: 10,
+      question:
+        'Differentiate In-situ and Ex-Situ conservation of Biodiversity. Discuss various types of in-situ conservation with suitable example.',
+      cos: ['CO1'],
+      learningLevels: ['L1'],
+      summary:
+        'In-situ conservation protects species inside their natural habitats, whereas ex-situ protects them off-site under human care. Major in-situ mechanisms in India include Biosphere Reserves, National Parks, Wildlife Sanctuaries, and Sacred Groves.',
+      blocks: [
+        {
+          type: 'heading',
+          text: 'Difference Between In-situ and Ex-situ Conservation',
+        },
+        {
+          type: 'table',
+          caption: 'Table 1.6 — Comparison of In-situ and Ex-situ conservation approaches',
+          headers: ['Parameter', 'In-situ Conservation (On-site)', 'Ex-situ Conservation (Off-site)'],
+          rows: [
+            ['Location', 'Inside the organism’s natural habitat and ecosystem.', 'Outside the natural habitat in controlled human-managed facilities.'],
+            ['Core Focus', 'Preserves the entire ecosystem, food web, and natural evolutionary processes.', 'Preserves individual threatened species or genetic material.'],
+            ['Human Interference', 'Minimal; natural ecological interactions continue.', 'High; feeding, breeding, and health are actively managed.'],
+            ['Cost & Scale', 'Cost-effective for conserving large numbers of species simultaneously.', 'Relatively expensive per species; limited capacity.'],
+            ['Genetic Adaptation', 'Species continue evolving and adapting to environmental changes.', 'Evolutionary pressures are reduced; risk of genetic drift or domestication.'],
+            ['Examples', 'National Parks, Wildlife Sanctuaries, Biosphere Reserves, Sacred Groves, Ramsar Wetlands.', 'Zoological parks, Botanical gardens, Seed banks, Gene banks, Cryopreservation, Tissue culture.'],
+          ],
+        },
+        {
+          type: 'heading',
+          text: 'Types of In-situ Conservation with Indian Examples',
+        },
+        {
+          type: 'list',
+          ordered: true,
+          items: [
+            {
+              label: 'Biosphere Reserves',
+              text: 'Large internationally recognized landscapes (UNESCO MAB programme) conserving biodiversity alongside traditional human livelihoods. Divided into three zones: strictly protected Core Zone, limited-research Buffer Zone, and sustainable-use Transition Zone. Examples: Nilgiri Biosphere Reserve (TN/KA/KL — India’s first), Similipal (Odisha), Sundarbans (West Bengal), Nanda Devi (Uttarakhand).',
+            },
+            {
+              label: 'National Parks',
+              text: 'Strictly protected areas notified under the Wildlife (Protection) Act, 1972 to safeguard wildlife and entire habitats. Grazing, forestry, hunting, and private rights are strictly prohibited. Examples: Kaziranga National Park (Assam — one-horned rhino), Jim Corbett National Park (Uttarakhand — tigers), Gir National Park (Gujarat — Asiatic lion), Bhitarkanika National Park (Odisha — saltwater crocodile).',
+            },
+            {
+              label: 'Wildlife Sanctuaries',
+              text: 'Protected areas primarily dedicated to conserving specific fauna. Certain regulated activities such as controlled grazing, firewood collection, or tourism may be permitted so long as they do not harm wildlife. Examples: Chilika (Nalaban) Bird Sanctuary (Odisha), Periyar Wildlife Sanctuary (Kerala), Sariska (Rajasthan).',
+            },
+            {
+              label: 'Sacred Groves',
+              text: 'Patches of virgin forest traditionally protected by indigenous communities due to religious and cultural reverence. They act as living gene pools for rare medicinal plants. Examples: Mawphlang and Cherrapunji groves (Khasi & Jaintia Hills, Meghalaya), Sarguja groves (Chhattisgarh), Western Ghats groves (Karnataka/Kerala).',
+            },
+            {
+              label: 'Ramsar Wetlands & Project Reserves',
+              text: 'Wetlands of international importance under the Ramsar Convention (e.g., Chilika Lake, Odisha; Loktak Lake, Manipur; Keoladeo, Rajasthan), plus species-focused habitat networks like Project Tiger reserves and Project Elephant corridors.',
+            },
+          ],
+        },
+      ],
+      keyTakeaways: [
+        'In-situ keeps species in their natural ecosystem; ex-situ provides backup protection off-site.',
+        'Biosphere Reserves follow a three-zone model: Core → Buffer → Transition.',
+        'National Parks have stricter legal protection than Wildlife Sanctuaries.',
+      ],
+    },
+  ],
+};

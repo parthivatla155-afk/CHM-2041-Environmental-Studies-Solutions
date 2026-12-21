@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-paper: #FBF9F4;
+  --color-paper-warm: #F3EFE6;
+  --color-ink: #1C1917;
+  --color-ink-muted: #57534E;
+  --color-hairline: #E3DDD0;
+  --color-forest: #1B4332;
+  --color-forest-soft: #EBF2EE;
+  --color-forest-mid: #2D6A4F;
+  --color-cerulean: #1E4E6E;
+  --color-cerulean-soft: #EAF1F6;
+  --color-ochre: #8C5319;
+  --color-ochre-soft: #F7EFE4;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  ::selection {
+    background-color: #D8E8DF;
+    color: #142F23;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.balance-text {
+  text-wrap: balance;
+}
+
+/* Custom hairline scrollbar for TOC sidebar */
+.subtle-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+.subtle-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.subtle-scroll::-webkit-scrollbar-thumb {
+  background: #D6CFC1;
+  border-radius: 9999px;
+}
+.subtle-scroll::-webkit-scrollbar-thumb:hover {
+  background: #B8AF9F;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm 14mm 16mm 14mm;
+  }
+
+  html,
+  body {
+    background: #FFFFFF !important;
+    color: #111111 !important;
+    font-size: 10pt;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-full-width {
+    max-width: 100% !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  .question-article {
+    break-inside: auto;
+    page-break-inside: auto;
+    border: none !important;
+    border-bottom: 1px solid #D4D4D4 !important;
+    box-shadow: none !important;
+    padding: 12pt 0 !important;
+    background: #FFFFFF !important;
+  }
+
+  .diagram-figure,
+  .reaction-block,
+  .data-table-wrap,
+  .derivation-box {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

@@ -1,4 +1,4 @@
-﻿{
+{
     "name":  "react-example",
     "private":  true,
     "version":  "0.0.0",
@@ -51,5 +51,7 @@
                   "win":  {
                               "target":  "nsis"
                           }
-              }
+              },
+    "description":  "CHM 2041 Environmental Studies Solutions",
+    "author":  "ITER SOA University"
 }
